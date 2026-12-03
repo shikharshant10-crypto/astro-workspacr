@@ -1,0 +1,9 @@
+ASTRA GitHub deployment patch
+
+Upload the folders and files in this ZIP to the repository root, preserving paths.
+Do not delete or replace app.py, requirements.txt, or the existing root-level index.html/style.css/icons yet.
+
+This patch supplies Flask's required templates/index.html, static assets, PWA manifest/service worker, Dockerfile and Render config.
+The root-level duplicate index.html/style.css/icons can remain temporarily; Flask serves templates/index.html and static/*.
+
+Then deploy the repository as a Render Docker Web Service. Verify GET /health returns {"status":"ok","service":"ASTRA","version":"1.1.0"}.
